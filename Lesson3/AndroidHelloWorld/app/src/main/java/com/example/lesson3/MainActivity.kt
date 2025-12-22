@@ -14,6 +14,6 @@ class MainActivity: ComponentActivity() {
         val textView: TextView = findViewById(R.id.textView)
 
         // Hiển thị thông báo Hello World
-        textView.text = "Hello, World!\nLê Phúc Hưng - 20215276"
+        textView.text = "Hello, World!\nNguyễn Đăng Phúc Hưng - 2022084"
     }
 }

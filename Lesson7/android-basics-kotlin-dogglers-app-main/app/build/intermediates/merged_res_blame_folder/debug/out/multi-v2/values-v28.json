@@ -4,7 +4,7 @@
             "outputFile": "com.example.dogglers.app-mergeDebugResources-27:/values-v28/values-v28.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Dell\\.gradle\\caches\\transforms-3\\524e29a915b36a842d68532d8af20ed8\\transformed\\material-1.6.0\\res\\values-v28\\values-v28.xml",
+                    "source": "C:\\Users\\Hung\\.gradle\\caches\\transforms-3\\5ede781d04a658ef1ee70e78bb9540be\\transformed\\material-1.6.0\\res\\values-v28\\values-v28.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
@@ -14,7 +14,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\Dell\\.gradle\\caches\\transforms-3\\66c8d48c834eddde4925982e2dd9221e\\transformed\\appcompat-1.4.1\\res\\values-v28\\values-v28.xml",
+                    "source": "C:\\Users\\Hung\\.gradle\\caches\\transforms-3\\5a7d9943534b4fe1b89adae43273c351\\transformed\\appcompat-1.4.1\\res\\values-v28\\values-v28.xml",
                     "from": {
                         "startLines": "2,3,4,8",
                         "startColumns": "4,4,4,4",
